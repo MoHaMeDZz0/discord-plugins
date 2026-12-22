@@ -29,25 +29,22 @@ You need Windows and Discord Phoenix. To get Phoenix, open Discord's Settings, s
 
 1. **[Download Discord-Plugins-made-by-MoHaMeDZz.exe](https://github.com/MoHaMeDZz0/discord-plugins/releases/latest/download/Discord-Plugins-made-by-MoHaMeDZz.exe)**
 2. Open it. Windows may warn about an unknown publisher, because the app has no paid certificate. If you downloaded it from this page, press **More info**, then **Run anyway**.
-3. Read the warning, press **I understand, continue**, then **Add certificate**, and confirm in Windows.
-4. Press **Turn on** under "Last step". That is the whole setup: from now on just open Discord as usual.
-5. In Discord, open the **Plugins** chat at the top of your direct messages and turn on what you want.
+3. Read the warning, press **I understand, install**, and press **Yes** when Windows asks about the certificate. That is the whole setup: from now on just open Discord as usual.
+4. In Discord, open the **Plugins** chat at the top of your direct messages and turn on what you want.
 
-New versions download by themselves while the app is running. Then press **Update and restart**, in the app or in the Plugins chat. If you don't, the new version is used the next time you open the app.
+New versions download by themselves while the app is running. The Plugins chat then sends you a message with an **Update and restart** button, so you can update when it suits you. If you don't, the new version is used the next time you open the app.
 
 ## Good to know
 
-After setup the app runs hidden and starts with Windows. It keeps its own copy in `%LOCALAPPDATA%\DiscordPlugins`, so you can delete the file you downloaded. When you open Discord, the app closes it right away and opens it again with plugins, so you may see it start twice. To see the app's window, open the app again. **Quit completely** in Settings stops it.
-
-If you pressed **Not now**, keep the app open while you use Discord and start Discord from it, or use the **Discord with plugins** desktop shortcut (add it in Settings).
+After setup the app runs hidden and starts with Windows. It keeps its own copy in `%LOCALAPPDATA%\DiscordPlugins`, so you can delete the file you downloaded. When you open Discord, the app closes it right away and opens it again with plugins, so you may see it start twice. The app's window has only **Update** and **Uninstall**. Open the app again to see it.
 
 Phoenix counts a Discord that closes in its first 30 seconds as a crash, and after three in a row it switches back to classic Discord. So the app reopens Discord early only when no start was lost just before, and otherwise waits until Discord has finished starting.
 
-With the app running, Discord shows a **Plugins** chat in your direct messages, with an On/Off button for each plugin. The chat exists only on your PC: the app answers everything about it, and nothing about it is sent to Discord. For this the app reads Phoenix's connection to Discord even when every plugin is off. You can turn the chat off in Settings.
+With the app running, Discord shows a **Plugins** chat in your direct messages, with an On/Off button for each plugin. The chat exists only on your PC: the app answers everything about it, and nothing about it is sent to Discord. For this the app reads Phoenix's connection to Discord even when every plugin is off. All settings are there too: updates, Text Replace rules and the optional window below.
 
 There is also an optional Plugins window that sits on top of Discord's settings page (off by default, Discord must be set to English).
 
-To uninstall: open the app, go to Settings, press **Uninstall Discord Plugins** and accept when Windows asks about the certificate. This removes everything the app added to your PC. Then delete the file you downloaded.
+To uninstall: open the app, press **Uninstall** and accept when Windows asks about the certificate. This removes everything the app added to your PC. Then delete the file you downloaded.
 
 ## How it works, and what it can see
 
