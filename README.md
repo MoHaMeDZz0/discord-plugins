@@ -47,7 +47,7 @@ With the app running, Discord shows a **Plugins** chat in your direct messages, 
 
 There is also an optional Plugins window that sits on top of Discord's settings page (off by default, Discord must be set to English).
 
-To uninstall: in Settings turn off **Plugins open with Discord by themselves**, quit Discord, press **Remove certificate**, then delete the app and `%LOCALAPPDATA%\DiscordPlugins`.
+To uninstall: open the app, go to Settings, press **Uninstall Discord Plugins** and accept when Windows asks about the certificate. This removes everything the app added to your PC. Then delete the file you downloaded.
 
 ## How it works, and what it can see
 
