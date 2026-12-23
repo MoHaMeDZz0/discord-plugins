@@ -66,6 +66,7 @@ Made by **MoHaMeDZz**.
 
 | Plugin | What it does |
 |---|---|
+| Spotify Player | A small player right above your name in Discord: album cover, song, a bar you can drag, shuffle, previous, pause, next and repeat. It controls the Spotify app on this PC through Windows, so it needs no Spotify login or Premium. The arrow in its corner makes it one line high. |
 | Voice Narrator | Windows' voice says who joins or leaves your voice channel. |
 | Hide Chosen Games | Keeps the games you choose under Settings out of your status. |
 | Hide All Games | Keeps every game out of your status. |
@@ -77,7 +78,6 @@ Made by **MoHaMeDZz**.
 
 The Plugins chat also has:
 
-- **Music:** the song Spotify plays, with Previous, Pause and Next buttons. It controls the Spotify app on this PC through Windows, so it needs no Spotify login or Premium.
 - **Info:** details about a server, the group chats you share with people, and your friends and requests. You can also pin chats there, and mark everything as read (it asks first).
 
 Names, marks and extra lines are added only on your PC. Nobody else sees them.
@@ -111,6 +111,7 @@ The app starts Phoenix with a proxy that runs only on your PC. No Discord file i
 
 - When a plugin or the Plugins chat needs it, the app reads Phoenix's connection to `discord.com` or `gateway*.discord.gg`. **That includes your login token and messages.** They stay in memory, are never saved or logged, and are sent only to Discord.
 - Images, videos and files go straight to Discord, not through the app. Any other connection passes through still encrypted.
+- The Spotify Player is a window of this app, placed in front of Discord. To know where, the app asks Windows' accessibility system, like a screen reader, only for the position of the box with your name and of open menus. It also looks at the colour of one dot of Discord's background, to match your theme.
 - The certificate is made on your PC and limited to Discord's domains. The key that could make more certificates is thrown away immediately.
 - Updates come from this project's GitHub releases and are installed only with a valid publisher signature.
 
