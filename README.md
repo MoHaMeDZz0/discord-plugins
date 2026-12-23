@@ -101,7 +101,7 @@ Phoenix counts a Discord that closes in its first 30 seconds as a crash, and aft
 
 With the app running, Discord shows a **Plugins** chat in your direct messages, with pages of plugins and an On/Off button for each one. Most changes work at once. When one needs a restart, a button for it appears. The chat exists only on your PC: the app answers everything about it, and nothing about it is sent to Discord. For this the app reads Phoenix's connection to Discord even when every plugin is off. All settings are there too: updates, Text Replace rules, commands, your names for people, hidden games, your Custom Activity and the optional window below.
 
-There is also an optional Plugins window that sits on top of Discord's settings page (off by default, Discord must be set to English).
+There is also an optional Plugins window that sits on top of Discord's settings page (off by default, Discord must be set to English). While its window is open, the app needs about 100 MB more memory.
 
 To uninstall: open the app, press **Uninstall** and accept when Windows asks about the certificate. This removes everything the app added to your PC. Then delete the file you downloaded.
 
@@ -110,7 +110,7 @@ To uninstall: open the app, press **Uninstall** and accept when Windows asks abo
 The app starts Phoenix with a proxy that runs only on your PC. No Discord file is changed.
 
 - When a plugin or the Plugins chat needs it, the app reads Phoenix's connection to `discord.com` or `gateway*.discord.gg`. **That includes your login token and messages.** They stay in memory, are never saved or logged, and are sent only to Discord.
-- Other connections, such as images and voice, pass through still encrypted.
+- Images, videos and files go straight to Discord, not through the app. Any other connection passes through still encrypted.
 - The certificate is made on your PC and limited to Discord's domains. The key that could make more certificates is thrown away immediately.
 - Updates come from this project's GitHub releases and are installed only with a valid publisher signature.
 
