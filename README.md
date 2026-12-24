@@ -67,7 +67,7 @@ Made by **MoHaMeDZz**.
 
 | Plugin | What it does |
 |---|---|
-| Device Marks | Shows 📱, 💻 or 🌐 after names in servers. |
+| Device Marks | Shows 📱, 💻 or 🌐 after names in servers, chats and direct messages, for people whose device Discord tells you. |
 | Owner Crown | Shows 👑 after the server owner's name. |
 | Timeout Length | Shows ⏳ and how long someone's timeout lasts after their name. |
 | Show Usernames | Adds the username after names in servers. |
@@ -113,7 +113,7 @@ Made by **MoHaMeDZz**.
 |---|---|
 | Spotify Player | A small player right above your name in Discord: album cover, song, a bar you can drag, shuffle, previous, pause, next and repeat. It controls the Spotify app on this PC through Windows, so it needs no Spotify login or Premium. The arrow in its corner makes it one line high. |
 | Spotify Shortcuts | Controls Spotify with the keyboard, also in games. Choose the keys under Settings. |
-| Fake Deafen | Shows you as muted and deafened in voice, but you still hear the others. You see the same icons next to your name in the channel. You can turn it on or off during a call. |
+| Fake Deafen | Shows you as muted and deafened in voice, but you still hear the others. The icons are for the others: your own Discord may not show them. You can turn it on or off during a call. |
 | Call Timer | Shows above your name how long you have been in voice, and who watches your stream. |
 | Ping | Shows above your name how fast Discord answers. |
 | Game Time | Counts how long you play each game. The Info page shows it. Kept on this PC only. |
