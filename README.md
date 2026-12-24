@@ -77,7 +77,6 @@ Made by **MoHaMeDZz**.
 | Top Role | Shows someone's highest role after their name. |
 | Staff Marks | Shows 🛡️ after admins and 🔧 after moderators. |
 | Badge Marks | Shows people's Discord badges after their name. |
-| Offline Detector | Shows 👻 after people who look offline but are in voice, or typed or wrote in the last 5 minutes. The Info page lists them. Someone who is invisible and does nothing can't be found. |
 | In Voice Mark | Shows 🎧 after people in your voice channel and 🔊 after people in another one. |
 
 ### Status
@@ -115,6 +114,9 @@ Made by **MoHaMeDZz**.
 | Spotify Player | A small player right above your name in Discord: album cover, song, a bar you can drag, shuffle, previous, pause, next and repeat. It controls the Spotify app on this PC through Windows, so it needs no Spotify login or Premium. The arrow in its corner makes it one line high. |
 | Spotify Shortcuts | Controls Spotify with the keyboard, also in games. Choose the keys under Settings. |
 | Fake Deafen | Shows you as muted and deafened in voice, but you still hear the others. The icons are for the others: your own Discord may not show them. You can turn it on or off during a call. |
+| Follow User | Moves you into someone's voice channel and follows them when they switch. Turn it on to choose who. Only moves you. |
+| Pull User | Moves the people you choose into your voice channel whenever you move. Turn it on to choose them. It needs permission to move members in that server, and others really see the move. |
+| Fake DM | Puts a fake message, or a call, into a chat — only you see it. Nothing is sent to anyone. Turn it on to write one. |
 | Call Timer | Shows above your name how long you have been in voice, and who watches your stream. |
 | Ping | Shows above your name how fast Discord answers. |
 | Game Time | Counts how long you play each game. The Info page shows it. Kept on this PC only. |
@@ -123,8 +125,10 @@ Made by **MoHaMeDZz**.
 
 The Plugins chat also has:
 
-- **Info:** details about a server, the group chats you share with people, and your friends and requests. You can also pin chats there, and mark everything as read (it asks first). It shows who is in voice in your servers, who looks offline but is active, what someone may do in a server, and someone's full-size picture and accounts.
+- **Info:** details about a server, the group chats you share with people, and your friends and requests. You can also pin chats there, and mark everything as read (it asks first). It shows who is in voice in your servers, what someone may do in a server, and someone's full-size picture and accounts.
 - **Your lists**, on the second part of the Info page: reminders, a to-do list, saved messages, saved statuses, and your friends' local times. They are saved on this PC only.
+
+Whenever a plugin needs a person, a server or a chat, you pick it from a list. You can search by username or display name, or look only at the people in your call or in its server.
 
 Names, marks and extra lines are added only on your PC. Nobody else sees them.
 
