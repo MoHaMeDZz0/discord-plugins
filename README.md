@@ -6,7 +6,7 @@ Made by **MoHaMeDZz**.
 
 > **Warning:** changing the Discord app breaks Discord's Terms of Service, and your account could be banned. Try it on a spare account first. This project is not made or approved by Discord.
 
-## [⬇ Download for Windows](https://github.com/MoHaMeDZz0/mzcord/releases/latest/download/MZCord.exe)
+## [⬇ Download for Windows](https://github.com/MoHaMeDZz0/discord-plugins/releases/latest/download/MZCord.exe)
 
 ## Plugins
 
@@ -139,7 +139,7 @@ Names, marks and extra lines are added only on your PC. Nobody else sees them.
 
 You need Windows and Discord Phoenix. To get Phoenix, open Discord's Settings, search for "Phoenix" and press **Switch to Phoenix**.
 
-1. **[Download MZCord.exe](https://github.com/MoHaMeDZz0/mzcord/releases/latest/download/MZCord.exe)**
+1. **[Download MZCord.exe](https://github.com/MoHaMeDZz0/discord-plugins/releases/latest/download/MZCord.exe)**
 2. Open it. Windows may warn about an unknown publisher, because the app has no paid certificate. If you downloaded it from this page, press **More info**, then **Run anyway**.
 3. Read the warning, press **I understand, install**, and press **Yes** when Windows asks about the certificate. That is the whole setup: from now on just open Discord as usual.
 4. In Discord, open the **Plugins** chat at the top of your direct messages and turn on what you want.
