@@ -32,6 +32,8 @@ Made by **MoHaMeDZz**.
 | Show Spoilers | Spoilers are open from the start. |
 | Show Suspected Spam | Messages from people Discord marked as spammers aren't collapsed. |
 | Message Link Previews | Shows the text behind a link to a Discord message, if this app has seen that message. |
+| Fix Broken Replies | When a reply shows "could not load", fetches the message it points to and fills it in. |
+| Dearrow | Replaces clickbait YouTube titles in messages with crowd-sourced ones from DeArrow. Only video ids go to the DeArrow service. |
 | Voice Message Download | Adds a download link under voice messages. |
 | File Download | Adds a download link under files. |
 | Image Names | Shows the file name under images. |
