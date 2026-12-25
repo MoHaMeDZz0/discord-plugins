@@ -1,4 +1,4 @@
-# Discord Plugins
+# MZCord
 
 A small Windows app that adds plugins to **Discord Phoenix**. Every plugin has its own switch and starts off.
 
@@ -6,7 +6,7 @@ Made by **MoHaMeDZz**.
 
 > **Warning:** changing the Discord app breaks Discord's Terms of Service, and your account could be banned. Try it on a spare account first. This project is not made or approved by Discord.
 
-## [⬇ Download for Windows](https://github.com/MoHaMeDZz0/discord-plugins/releases/latest/download/Discord-Plugins-made-by-MoHaMeDZz.exe)
+## [⬇ Download for Windows](https://github.com/MoHaMeDZz0/mzcord/releases/latest/download/MZCord.exe)
 
 ## Plugins
 
@@ -52,6 +52,7 @@ Made by **MoHaMeDZz**.
 | Unindent Code | Removes the extra spaces in front of code blocks you send. |
 | Custom Commands | Send ;name to send a text you saved under Settings. |
 | Auto Capitals | Starts your sentences with a capital letter. |
+| Clean Message Links | Removes canary. and ptb. from the Discord message links you send, so everyone can open them. |
 
 ### Servers
 
@@ -113,6 +114,7 @@ Made by **MoHaMeDZz**.
 |---|---|
 | Spotify Player | A small player right above your name in Discord: album cover, song, a bar you can drag, shuffle, previous, pause, next and repeat. It controls the Spotify app on this PC through Windows, so it needs no Spotify login or Premium. The arrow in its corner makes it one line high. |
 | Spotify Shortcuts | Controls Spotify with the keyboard, also in games. Choose the keys under Settings. |
+| Share Your Song | Type ;song in any chat to send what Spotify is playing on this PC. |
 | Fake Deafen | Shows you as muted and deafened in voice, but you still hear the others. The icons are for the others: your own Discord may not show them. You can turn it on or off during a call. |
 | Follow User | Moves you into someone's voice channel and follows them when they switch. Turn it on to choose who. Only moves you. |
 | Pull User | Moves the people you choose into your voice channel whenever you move. Turn it on to choose them. It needs permission to move members in that server, and others really see the move. |
@@ -120,6 +122,7 @@ Made by **MoHaMeDZz**.
 | Call Timer | Shows above your name how long you have been in voice, and who watches your stream. |
 | Ping | Shows above your name how fast Discord answers. |
 | Game Time | Counts how long you play each game. The Info page shows it. Kept on this PC only. |
+| Voice Rejoin | Joins your last voice channel again after Discord restarts or crashes, if you were still in it. |
 | Snow | Snow falls over your channel list while you use Discord. |
 | Cat | A cat follows your mouse while you use Discord. |
 
@@ -136,7 +139,7 @@ Names, marks and extra lines are added only on your PC. Nobody else sees them.
 
 You need Windows and Discord Phoenix. To get Phoenix, open Discord's Settings, search for "Phoenix" and press **Switch to Phoenix**.
 
-1. **[Download Discord-Plugins-made-by-MoHaMeDZz.exe](https://github.com/MoHaMeDZz0/discord-plugins/releases/latest/download/Discord-Plugins-made-by-MoHaMeDZz.exe)**
+1. **[Download MZCord.exe](https://github.com/MoHaMeDZz0/mzcord/releases/latest/download/MZCord.exe)**
 2. Open it. Windows may warn about an unknown publisher, because the app has no paid certificate. If you downloaded it from this page, press **More info**, then **Run anyway**.
 3. Read the warning, press **I understand, install**, and press **Yes** when Windows asks about the certificate. That is the whole setup: from now on just open Discord as usual.
 4. In Discord, open the **Plugins** chat at the top of your direct messages and turn on what you want.
